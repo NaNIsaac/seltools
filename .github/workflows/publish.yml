@@ -25,7 +25,7 @@ jobs:
 
   gates:
     if: github.event_name == 'release' || inputs.package == 'seltools'
-    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@3c147080c0d6968e7ec3fa6e5a848f5ae7bce7c8
+    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@7650b4b6aa3b7592ab60162406f0ef534bd7cd59
     permissions:
       contents: read
     with:
@@ -36,7 +36,7 @@ jobs:
   # home-folder paths; maturin builds them, so the gates only scan (leak-only)
   gates-rs:
     needs: ci
-    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@3c147080c0d6968e7ec3fa6e5a848f5ae7bce7c8
+    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@7650b4b6aa3b7592ab60162406f0ef534bd7cd59
     permissions:
       contents: read
     with:
